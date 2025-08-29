@@ -1,0 +1,1 @@
+print(f"in F:{int(input("in C: "))*9/5+32}")

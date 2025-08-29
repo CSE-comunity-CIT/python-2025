@@ -1,0 +1,1 @@
+l=sorted(list(map(int,input("nums: ").split())));print(l)

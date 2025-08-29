@@ -1,0 +1,1 @@
+print(f"largest: {max(int(input("a: ")),int(input("b: ")))}")

@@ -1,0 +1,1 @@
+print(sum(1 for i in input("s: ") if i.lower() in "aeiou"))

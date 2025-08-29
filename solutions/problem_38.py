@@ -1,0 +1,1 @@
+print(float(input("km: "))*0.621371)

@@ -1,0 +1,1 @@
+print(f"result: {int(input("num: "))**2}")

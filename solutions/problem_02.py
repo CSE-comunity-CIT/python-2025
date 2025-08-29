@@ -1,0 +1,1 @@
+print(f"sum:{int(input("num1: "))+int(input("num2: "))}")

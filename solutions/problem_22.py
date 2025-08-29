@@ -1,0 +1,1 @@
+print(sum(map(int,input("nums: ").split()))/3)

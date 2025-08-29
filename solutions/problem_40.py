@@ -1,0 +1,1 @@
+print(float(input("p: "))*(1+float(input("r: "))/100)**float(input("t: ")))

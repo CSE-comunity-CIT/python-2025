@@ -1,0 +1,1 @@
+s=input("s: ");c=0;[c:=c+1 for i in s];print(c)

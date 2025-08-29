@@ -1,0 +1,1 @@
+a=float(input("a: "));op=input("op: ");b=float(input("b: "));print(eval(f'{a}{op}{b}'))

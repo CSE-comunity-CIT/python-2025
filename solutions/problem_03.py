@@ -1,0 +1,1 @@
+print(f"Area:{int(input("length: "))*int(input("width: "))}")

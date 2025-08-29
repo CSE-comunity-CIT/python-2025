@@ -1,0 +1,1 @@
+a,b=0,1;[print(a) for i in range(int(input("n: "))) if (a:=a+b)-(b:=a-b)]

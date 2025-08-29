@@ -1,0 +1,1 @@
+a=sum(map(int,input("marks: ").split()))/5;print(f'avg:{a}, grade:{'A' if a>=90 else 'B' if a>=80 else 'C' if a>=70 else 'D' if a>=60 else 'F'}')

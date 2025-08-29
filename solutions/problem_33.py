@@ -1,0 +1,1 @@
+import math;print(math.gcd(int(input("a: ")),int(input("b: "))))

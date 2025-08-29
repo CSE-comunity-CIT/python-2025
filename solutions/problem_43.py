@@ -1,0 +1,1 @@
+n=int(input("n: "));print("Divisible" if n%3==0 and n%5==0 else "Not Divisible")

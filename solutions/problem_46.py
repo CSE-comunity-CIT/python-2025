@@ -1,0 +1,1 @@
+print("Eligible" if int(input("age: "))>=18 else "Not Eligible")
